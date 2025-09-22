@@ -1,0 +1,303 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Dropbox\\System_app\\SystemServer_2.0\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{132B0A45-5910-4AD7-8153-7307AEDDFC55}|SystemServer_2.0\\SystemServer_2.0.vbproj|D:\\Dropbox\\System_app\\SystemServer_2.0\\systemserver_2.0\\login.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{132B0A45-5910-4AD7-8153-7307AEDDFC55}|SystemServer_2.0\\SystemServer_2.0.vbproj|solutionrelative:systemserver_2.0\\login.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{132B0A45-5910-4AD7-8153-7307AEDDFC55}|SystemServer_2.0\\SystemServer_2.0.vbproj|D:\\Dropbox\\System_app\\SystemServer_2.0\\systemserver_2.0\\maingui.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{132B0A45-5910-4AD7-8153-7307AEDDFC55}|SystemServer_2.0\\SystemServer_2.0.vbproj|solutionrelative:systemserver_2.0\\maingui.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{132B0A45-5910-4AD7-8153-7307AEDDFC55}|SystemServer_2.0\\SystemServer_2.0.vbproj|d:\\dropbox\\system_app\\systemserver_2.0\\systemserver_2.0\\module_sql.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{132B0A45-5910-4AD7-8153-7307AEDDFC55}|SystemServer_2.0\\SystemServer_2.0.vbproj|solutionrelative:systemserver_2.0\\module_sql.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{132B0A45-5910-4AD7-8153-7307AEDDFC55}|SystemServer_2.0\\SystemServer_2.0.vbproj|D:\\Dropbox\\System_app\\SystemServer_2.0\\systemserver_2.0\\module_socket_handler.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{132B0A45-5910-4AD7-8153-7307AEDDFC55}|SystemServer_2.0\\SystemServer_2.0.vbproj|solutionrelative:systemserver_2.0\\module_socket_handler.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{132B0A45-5910-4AD7-8153-7307AEDDFC55}|SystemServer_2.0\\SystemServer_2.0.vbproj|D:\\Dropbox\\System_app\\SystemServer_2.0\\systemserver_2.0\\module_declaration.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{132B0A45-5910-4AD7-8153-7307AEDDFC55}|SystemServer_2.0\\SystemServer_2.0.vbproj|solutionrelative:systemserver_2.0\\module_declaration.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{132B0A45-5910-4AD7-8153-7307AEDDFC55}|SystemServer_2.0\\SystemServer_2.0.vbproj|D:\\Dropbox\\System_app\\SystemServer_2.0\\systemserver_2.0\\module_special_action.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{132B0A45-5910-4AD7-8153-7307AEDDFC55}|SystemServer_2.0\\SystemServer_2.0.vbproj|solutionrelative:systemserver_2.0\\module_special_action.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{132B0A45-5910-4AD7-8153-7307AEDDFC55}|SystemServer_2.0\\SystemServer_2.0.vbproj|D:\\Dropbox\\System_app\\SystemServer_2.0\\systemserver_2.0\\module_accounting.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{132B0A45-5910-4AD7-8153-7307AEDDFC55}|SystemServer_2.0\\SystemServer_2.0.vbproj|solutionrelative:systemserver_2.0\\module_accounting.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{132B0A45-5910-4AD7-8153-7307AEDDFC55}|SystemServer_2.0\\SystemServer_2.0.vbproj|D:\\Dropbox\\System_app\\SystemServer_2.0\\systemserver_2.0\\module_access_level_restrictions.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{132B0A45-5910-4AD7-8153-7307AEDDFC55}|SystemServer_2.0\\SystemServer_2.0.vbproj|solutionrelative:systemserver_2.0\\module_access_level_restrictions.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{132B0A45-5910-4AD7-8153-7307AEDDFC55}|SystemServer_2.0\\SystemServer_2.0.vbproj|D:\\Dropbox\\System_app\\SystemServer_2.0\\systemserver_2.0\\load_finalizer.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{132B0A45-5910-4AD7-8153-7307AEDDFC55}|SystemServer_2.0\\SystemServer_2.0.vbproj|solutionrelative:systemserver_2.0\\load_finalizer.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{132B0A45-5910-4AD7-8153-7307AEDDFC55}|SystemServer_2.0\\SystemServer_2.0.vbproj|D:\\Dropbox\\System_app\\SystemServer_2.0\\systemserver_2.0\\load_finalizer.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{132B0A45-5910-4AD7-8153-7307AEDDFC55}|SystemServer_2.0\\SystemServer_2.0.vbproj|solutionrelative:systemserver_2.0\\load_finalizer.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{132B0A45-5910-4AD7-8153-7307AEDDFC55}|SystemServer_2.0\\SystemServer_2.0.vbproj|D:\\Dropbox\\System_app\\SystemServer_2.0\\systemserver_2.0\\initialsettings.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{132B0A45-5910-4AD7-8153-7307AEDDFC55}|SystemServer_2.0\\SystemServer_2.0.vbproj|solutionrelative:systemserver_2.0\\initialsettings.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{132B0A45-5910-4AD7-8153-7307AEDDFC55}|SystemServer_2.0\\SystemServer_2.0.vbproj|D:\\Dropbox\\System_app\\SystemServer_2.0\\systemserver_2.0\\maingui.designer.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{132B0A45-5910-4AD7-8153-7307AEDDFC55}|SystemServer_2.0\\SystemServer_2.0.vbproj|solutionrelative:systemserver_2.0\\maingui.designer.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00000000-0000-0000-0000-000000000000}|\u003CSolution\u003E|SystemServer_2.0||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{132B0A45-5910-4AD7-8153-7307AEDDFC55}|SystemServer_2.0\\SystemServer_2.0.vbproj|D:\\Dropbox\\System_app\\SystemServer_2.0\\systemserver_2.0\\controller.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{132B0A45-5910-4AD7-8153-7307AEDDFC55}|SystemServer_2.0\\SystemServer_2.0.vbproj|solutionrelative:systemserver_2.0\\controller.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{132B0A45-5910-4AD7-8153-7307AEDDFC55}|SystemServer_2.0\\SystemServer_2.0.vbproj|D:\\Dropbox\\System_app\\SystemServer_2.0\\systemserver_2.0\\module_timerpanel.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{132B0A45-5910-4AD7-8153-7307AEDDFC55}|SystemServer_2.0\\SystemServer_2.0.vbproj|solutionrelative:systemserver_2.0\\module_timerpanel.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{132B0A45-5910-4AD7-8153-7307AEDDFC55}|SystemServer_2.0\\SystemServer_2.0.vbproj|D:\\Dropbox\\System_app\\SystemServer_2.0\\systemserver_2.0\\module_start_up.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{132B0A45-5910-4AD7-8153-7307AEDDFC55}|SystemServer_2.0\\SystemServer_2.0.vbproj|solutionrelative:systemserver_2.0\\module_start_up.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 15,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Load_finalizer.vb",
+              "DocumentMoniker": "D:\\Dropbox\\System_app\\SystemServer_2.0\\SystemServer_2.0\\Load_finalizer.vb",
+              "RelativeDocumentMoniker": "SystemServer_2.0\\Load_finalizer.vb",
+              "ToolTip": "D:\\Dropbox\\System_app\\SystemServer_2.0\\SystemServer_2.0\\Load_finalizer.vb",
+              "RelativeToolTip": "SystemServer_2.0\\Load_finalizer.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-09-22T10:17:59.468Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainGUI.vb [Design]",
+              "DocumentMoniker": "D:\\Dropbox\\System_app\\SystemServer_2.0\\SystemServer_2.0\\MainGUI.vb",
+              "RelativeDocumentMoniker": "SystemServer_2.0\\MainGUI.vb",
+              "ToolTip": "D:\\Dropbox\\System_app\\SystemServer_2.0\\SystemServer_2.0\\MainGUI.vb [Design]",
+              "RelativeToolTip": "SystemServer_2.0\\MainGUI.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-09-22T10:10:26.918Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "MainGUI.Designer.vb",
+              "DocumentMoniker": "D:\\Dropbox\\System_app\\SystemServer_2.0\\SystemServer_2.0\\MainGUI.Designer.vb",
+              "RelativeDocumentMoniker": "SystemServer_2.0\\MainGUI.Designer.vb",
+              "ToolTip": "D:\\Dropbox\\System_app\\SystemServer_2.0\\SystemServer_2.0\\MainGUI.Designer.vb",
+              "RelativeToolTip": "SystemServer_2.0\\MainGUI.Designer.vb",
+              "ViewState": "AgIAAOUQAAAAAAAAAAAswPsQAABRAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-09-22T10:08:24.708Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "InitialSettings.vb [Design]",
+              "DocumentMoniker": "D:\\Dropbox\\System_app\\SystemServer_2.0\\SystemServer_2.0\\InitialSettings.vb",
+              "RelativeDocumentMoniker": "SystemServer_2.0\\InitialSettings.vb",
+              "ToolTip": "D:\\Dropbox\\System_app\\SystemServer_2.0\\SystemServer_2.0\\InitialSettings.vb [Design]",
+              "RelativeToolTip": "SystemServer_2.0\\InitialSettings.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-09-01T04:10:52.272Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Load_finalizer.vb [Design]",
+              "DocumentMoniker": "D:\\Dropbox\\System_app\\SystemServer_2.0\\SystemServer_2.0\\Load_finalizer.vb",
+              "RelativeDocumentMoniker": "SystemServer_2.0\\Load_finalizer.vb",
+              "ToolTip": "D:\\Dropbox\\System_app\\SystemServer_2.0\\SystemServer_2.0\\Load_finalizer.vb [Design]",
+              "RelativeToolTip": "SystemServer_2.0\\Load_finalizer.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-09-01T04:10:50.239Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Module_Start_up.vb",
+              "DocumentMoniker": "D:\\Dropbox\\System_app\\SystemServer_2.0\\SystemServer_2.0\\Module_Start_up.vb",
+              "RelativeDocumentMoniker": "SystemServer_2.0\\Module_Start_up.vb",
+              "ToolTip": "D:\\Dropbox\\System_app\\SystemServer_2.0\\SystemServer_2.0\\Module_Start_up.vb",
+              "RelativeToolTip": "SystemServer_2.0\\Module_Start_up.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-08-28T14:56:47.134Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Module_TimerPanel.vb",
+              "DocumentMoniker": "D:\\Dropbox\\System_app\\SystemServer_2.0\\SystemServer_2.0\\Module_TimerPanel.vb",
+              "RelativeDocumentMoniker": "SystemServer_2.0\\Module_TimerPanel.vb",
+              "ToolTip": "D:\\Dropbox\\System_app\\SystemServer_2.0\\SystemServer_2.0\\Module_TimerPanel.vb",
+              "RelativeToolTip": "SystemServer_2.0\\Module_TimerPanel.vb",
+              "ViewState": "AgIAAFoAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-08-28T14:56:45.814Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Module_SQL.vb",
+              "DocumentMoniker": "D:\\Dropbox\\System_app\\SystemServer_2.0\\SystemServer_2.0\\Module_SQL.vb",
+              "RelativeDocumentMoniker": "SystemServer_2.0\\Module_SQL.vb",
+              "ToolTip": "D:\\Dropbox\\System_app\\SystemServer_2.0\\SystemServer_2.0\\Module_SQL.vb",
+              "RelativeToolTip": "SystemServer_2.0\\Module_SQL.vb",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAgwBcAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-08-28T14:56:38.867Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Module_Special_action.vb",
+              "DocumentMoniker": "D:\\Dropbox\\System_app\\SystemServer_2.0\\SystemServer_2.0\\Module_Special_action.vb",
+              "RelativeDocumentMoniker": "SystemServer_2.0\\Module_Special_action.vb",
+              "ToolTip": "D:\\Dropbox\\System_app\\SystemServer_2.0\\SystemServer_2.0\\Module_Special_action.vb",
+              "RelativeToolTip": "SystemServer_2.0\\Module_Special_action.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAA6wAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-08-28T14:56:38.147Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Module_Socket_handler.vb",
+              "DocumentMoniker": "D:\\Dropbox\\System_app\\SystemServer_2.0\\SystemServer_2.0\\Module_Socket_handler.vb",
+              "RelativeDocumentMoniker": "SystemServer_2.0\\Module_Socket_handler.vb",
+              "ToolTip": "D:\\Dropbox\\System_app\\SystemServer_2.0\\SystemServer_2.0\\Module_Socket_handler.vb",
+              "RelativeToolTip": "SystemServer_2.0\\Module_Socket_handler.vb",
+              "ViewState": "AgIAALgBAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-08-28T14:56:37.307Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Module_Accounting.vb",
+              "DocumentMoniker": "D:\\Dropbox\\System_app\\SystemServer_2.0\\SystemServer_2.0\\Module_Accounting.vb",
+              "RelativeDocumentMoniker": "SystemServer_2.0\\Module_Accounting.vb",
+              "ToolTip": "D:\\Dropbox\\System_app\\SystemServer_2.0\\SystemServer_2.0\\Module_Accounting.vb",
+              "RelativeToolTip": "SystemServer_2.0\\Module_Accounting.vb",
+              "ViewState": "AgIAAHwAAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-08-28T14:56:35.068Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Module_Access_Level_Restrictions.vb",
+              "DocumentMoniker": "D:\\Dropbox\\System_app\\SystemServer_2.0\\SystemServer_2.0\\Module_Access_Level_Restrictions.vb",
+              "RelativeDocumentMoniker": "SystemServer_2.0\\Module_Access_Level_Restrictions.vb",
+              "ToolTip": "D:\\Dropbox\\System_app\\SystemServer_2.0\\SystemServer_2.0\\Module_Access_Level_Restrictions.vb",
+              "RelativeToolTip": "SystemServer_2.0\\Module_Access_Level_Restrictions.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-08-28T14:56:32.363Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Login.vb [Design]",
+              "DocumentMoniker": "D:\\Dropbox\\System_app\\SystemServer_2.0\\SystemServer_2.0\\Login.vb",
+              "RelativeDocumentMoniker": "SystemServer_2.0\\Login.vb",
+              "ToolTip": "D:\\Dropbox\\System_app\\SystemServer_2.0\\SystemServer_2.0\\Login.vb [Design]",
+              "RelativeToolTip": "SystemServer_2.0\\Login.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-08-28T14:56:25.674Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Module_declaration.vb",
+              "DocumentMoniker": "D:\\Dropbox\\System_app\\SystemServer_2.0\\SystemServer_2.0\\Module_declaration.vb",
+              "RelativeDocumentMoniker": "SystemServer_2.0\\Module_declaration.vb",
+              "ToolTip": "D:\\Dropbox\\System_app\\SystemServer_2.0\\SystemServer_2.0\\Module_declaration.vb",
+              "RelativeToolTip": "SystemServer_2.0\\Module_declaration.vb",
+              "ViewState": "AgIAADsAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-08-28T14:56:36.115Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "controller.vb [Design]",
+              "DocumentMoniker": "D:\\Dropbox\\System_app\\SystemServer_2.0\\SystemServer_2.0\\controller.vb",
+              "RelativeDocumentMoniker": "SystemServer_2.0\\controller.vb",
+              "ToolTip": "D:\\Dropbox\\System_app\\SystemServer_2.0\\SystemServer_2.0\\controller.vb [Design]",
+              "RelativeToolTip": "SystemServer_2.0\\controller.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-08-28T14:41:14.468Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "SystemServer_2.0",
+              "DocumentMoniker": "D:\\Dropbox\\System_app\\SystemServer_2.0\\SystemServer_2.0\\SystemServer_2.0.vbproj",
+              "RelativeDocumentMoniker": "SystemServer_2.0\\SystemServer_2.0.vbproj",
+              "ToolTip": "D:\\Dropbox\\System_app\\SystemServer_2.0\\SystemServer_2.0\\SystemServer_2.0.vbproj",
+              "RelativeToolTip": "SystemServer_2.0\\SystemServer_2.0.vbproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-08-28T14:40:55.027Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 1400,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{004be353-6879-467c-9d1e-9ac23cdf6d49}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

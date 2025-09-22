@@ -1,0 +1,41 @@
+D:\Dropbox\System app\SystemServer_2.0\SystemServer_2.0\bin\Debug\SystemServer_2.0.exe.config
+D:\Dropbox\System app\SystemServer_2.0\SystemServer_2.0\bin\Debug\SystemServer_2.0.exe
+D:\Dropbox\System app\SystemServer_2.0\SystemServer_2.0\bin\Debug\SystemServer_2.0.pdb
+D:\Dropbox\System app\SystemServer_2.0\SystemServer_2.0\bin\Debug\SystemServer_2.0.xml
+D:\Dropbox\System app\SystemServer_2.0\SystemServer_2.0\bin\Debug\Bunifu_UI_v1.5.3.dll
+D:\Dropbox\System app\SystemServer_2.0\SystemServer_2.0\obj\Debug\SystemServer_2.0.vbprojAssemblyReference.cache
+D:\Dropbox\System app\SystemServer_2.0\SystemServer_2.0\obj\Debug\SystemServer_2._0.GUI.resources
+D:\Dropbox\System app\SystemServer_2.0\SystemServer_2.0\obj\Debug\SystemServer_2._0.InitialSettings.resources
+D:\Dropbox\System app\SystemServer_2.0\SystemServer_2.0\obj\Debug\SystemServer_2._0.Login.resources
+D:\Dropbox\System app\SystemServer_2.0\SystemServer_2.0\obj\Debug\SystemServer_2._0.Resources.resources
+D:\Dropbox\System app\SystemServer_2.0\SystemServer_2.0\obj\Debug\SystemServer_2.0.vbproj.GenerateResource.cache
+D:\Dropbox\System app\SystemServer_2.0\SystemServer_2.0\obj\Debug\SystemServer_2.0.vbproj.CoreCompileInputs.cache
+D:\Dropbox\System app\SystemServer_2.0\SystemServer_2.0\obj\Debug\SystemServer_2.0.vbproj.CopyComplete
+D:\Dropbox\System app\SystemServer_2.0\SystemServer_2.0\obj\Debug\SystemServer_2.0.exe
+D:\Dropbox\System app\SystemServer_2.0\SystemServer_2.0\obj\Debug\SystemServer_2.0.xml
+D:\Dropbox\System app\SystemServer_2.0\SystemServer_2.0\obj\Debug\SystemServer_2.0.pdb
+D:\Dropbox\System app\SystemServer_2.0\SystemServer_2.0\obj\Debug\SystemServer_2._0.controller.resources
+D:\Dropbox\System app\SystemServer_2.0\SystemServer_2.0\obj\Debug\SystemServer_2._0.Load_finalizer.resources
+D:\Dropbox\System_app\SystemServer_2.0\SystemServer_2.0\bin\Debug\SystemServer_2.0.exe.config
+D:\Dropbox\System_app\SystemServer_2.0\SystemServer_2.0\bin\Debug\SystemServer_2.0.exe
+D:\Dropbox\System_app\SystemServer_2.0\SystemServer_2.0\bin\Debug\SystemServer_2.0.pdb
+D:\Dropbox\System_app\SystemServer_2.0\SystemServer_2.0\bin\Debug\SystemServer_2.0.xml
+D:\Dropbox\System_app\SystemServer_2.0\SystemServer_2.0\bin\Debug\Interop.MSWinsockLib.dll
+D:\Dropbox\System_app\SystemServer_2.0\SystemServer_2.0\bin\Debug\AxInterop.MSWinsockLib.dll
+D:\Dropbox\System_app\SystemServer_2.0\SystemServer_2.0\obj\Debug\SystemServer_2.0.vbproj.AssemblyReference.cache
+D:\Dropbox\System_app\SystemServer_2.0\SystemServer_2.0\obj\Debug\Interop.MSWinsockLib.dll
+D:\Dropbox\System_app\SystemServer_2.0\SystemServer_2.0\obj\Debug\AxInterop.MSWinsockLib.dll
+D:\Dropbox\System_app\SystemServer_2.0\SystemServer_2.0\obj\Debug\SystemServer_2.0.vbproj.ResolveComReference.cache
+D:\Dropbox\System_app\SystemServer_2.0\SystemServer_2.0\obj\Debug\SystemServer_2._0.controller.resources
+D:\Dropbox\System_app\SystemServer_2.0\SystemServer_2.0\obj\Debug\SystemServer_2._0.InitialSettings.resources
+D:\Dropbox\System_app\SystemServer_2.0\SystemServer_2.0\obj\Debug\SystemServer_2._0.Load_finalizer.resources
+D:\Dropbox\System_app\SystemServer_2.0\SystemServer_2.0\obj\Debug\SystemServer_2._0.lock.resources
+D:\Dropbox\System_app\SystemServer_2.0\SystemServer_2.0\obj\Debug\SystemServer_2._0.Login.resources
+D:\Dropbox\System_app\SystemServer_2.0\SystemServer_2.0\obj\Debug\SystemServer_2._0.GUI.resources
+D:\Dropbox\System_app\SystemServer_2.0\SystemServer_2.0\obj\Debug\SystemServer_2._0.Resources.resources
+D:\Dropbox\System_app\SystemServer_2.0\SystemServer_2.0\obj\Debug\SystemServer_2.0.vbproj.GenerateResource.cache
+D:\Dropbox\System_app\SystemServer_2.0\SystemServer_2.0\obj\Debug\SystemServer_2.0.vbproj.CoreCompileInputs.cache
+D:\Dropbox\System_app\SystemServer_2.0\SystemServer_2.0\obj\Debug\SystemSe.7C2BC720.Up2Date
+D:\Dropbox\System_app\SystemServer_2.0\SystemServer_2.0\obj\Debug\SystemServer_2.0.exe
+D:\Dropbox\System_app\SystemServer_2.0\SystemServer_2.0\obj\Debug\SystemServer_2.0.xml
+D:\Dropbox\System_app\SystemServer_2.0\SystemServer_2.0\obj\Debug\SystemServer_2.0.pdb
